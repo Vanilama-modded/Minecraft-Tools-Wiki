@@ -1,3 +1,4 @@
+
 [
     {
         "tool": "Command Generators",
@@ -995,6 +996,706 @@
                 "url": "https://modfolio.creeperkatze.dev/",
                 "name": "Modfolio",
                 "tooltip": "Generate fast, beautiful and consistent embeddable cards and badges for Modrinth, CurseForge, Hangar and Spigot content."
+            }
+        ]
+    },
+    {
+        "tool": "Schematics",
+        "links": [
+            {
+                "url": "https://schemat.io/",
+                "name": "Schemat",
+                "tooltip": "Upload a schematic. Open it anywhere. Turn it in the browser, download it in the format your world needs, and pull it onto a server in one command."
+            },
+            {
+                "url": "https://puregero.github.io/SchemToSchematic/",
+                "name": "SchemToSchematic",
+                "tooltip": "Convert the new worledit 1.13+ .schem files to the legacy 1.12- .schematic files"
+            },
+            {
+                "url": "https://www.mineprints.net/",
+                "name": "Mineprints",
+                "tooltip": ""
+            },
+            {
+                "url": "https://minecraftcirclegenerator.app/",
+                "name": "Minecraftcirclegenerator",
+                "tooltip": ""
+            },
+            {
+                "url": "https://donatstudios.com/PixelCircleGenerator",
+                "name": "PixelCircleGenerator",
+                "tooltip": ""
+            },
+            {
+                "url": "https://new.oranj.io/sphere/",
+                "name": "Oranj Sphere Generator",
+                "tooltip": ""
+            },
+            {
+                "url": "https://cquinn.dev/pixel-shape-generator/",
+                "name": "Pixel Shape Generator",
+                "tooltip": ""
+            },
+            {
+                "url": "https://www.domegenmc.com/",
+                "name": "Domegenmc",
+                "tooltip": ""
+            },
+            {
+                "url": "https://balloonshaper.xyz/",
+                "name": "Balloonshaper",
+                "tooltip": "Balloon & airship generator for Create: Aeronautics"
+            },
+            {
+                "url": "https://createmod.com/generators/propeller",
+                "name": "Createmod Propeller generator",
+                "tooltip": ""
+            },
+            {
+                "url": "https://createmod.com/generators/hull",
+                "name": "Createmod Hull generator",
+                "tooltip": ""
+            },
+            {
+                "url": "https://createmod.com/generators/balloon",
+                "name": "Createmod Balloon generator",
+                "tooltip": ""
+            },
+            {
+                "url": "https://www.gorillobuild.com/",
+                "name": "Gorillobuild",
+                "tooltip": "Interactive 3D build guides and explorable village maps, for Java & Bedrock."
+            },
+            {
+                "url": "https://discord.com/invite/tvpccRczWx",
+                "name": "TMC Catalogue",
+                "tooltip": "Schematics for Redstone Contraptions and Farms"
+            }
+        ]
+    },
+    {
+        "tool": "Toolbox",
+        "links": [
+            {
+                "url": "https://mc-tools.net/",
+                "name": "Mc Tools",
+                "tooltip": ""
+            },
+            {
+                "url": "https://ejd799.github.io/moddery/",
+                "name": "Moddery",
+                "tooltip": "An open-source, web-based mod builder for Minecraft"
+            },
+            {
+                "url": "https://blocktools.deep-orbit.com/",
+                "name": "Deep Orbit",
+                "tooltip": "Useful Tools For Minecraft Players"
+            },
+            {
+                "url": "https://mcutils.com/",
+                "name": "Mcutils",
+                "tooltip": "Community powered Minecraft utilities for developers, builders and players."
+            },
+            {
+                "url": "https://stroepwafel.au/cape-studio",
+                "name": "Cape Studio",
+                "tooltip": "Turn your Cape into a single sharable Image."
+            },
+            {
+                "url": "https://mcdf-tools.github.io/",
+                "name": "Minecraft Discontinued Features",
+                "tooltip": ""
+            },
+            {
+                "url": "https://minecraftutils.com/",
+                "name": "Minecraftutils",
+                "tooltip": "Explore a collection of calculators, generators, and other utilities and references for making your Minecraft gameplay easier."
+            },
+            {
+                "url": "https://mcbe-essentials.github.io/",
+                "name": "MCBE Essentials",
+                "tooltip": ""
+            },
+            {
+                "url": "https://labs.hardel.io/en-us",
+                "name": "Voxel Labs",
+                "tooltip": "a project that offers customization tools for Minecraft content with intuitive interfaces, for everyone."
+            },
+            {
+                "url": "https://www.packshare.site/",
+                "name": "Packshare",
+                "tooltip": "Modpack sharing"
+            },
+            {
+                "url": "https://mcglint.com/glintapplicator",
+                "name": "Mcglint",
+                "tooltip": "Apply an Enchantment glint to any image"
+            },
+            {
+                "url": "https://modrinth-search.dediamondpro.dev/",
+                "name": "Dediamondpro's Natural Language Modrinth Project Finder",
+                "tooltip": "a proof of concept website to allow you to search Modrinth projects with natural language."
+            },
+            {
+                "url": "https://modsrc.dev/",
+                "name": "Modsrc",
+                "tooltip": "Find a mod on Modrinth and browse its decompiled Java source. Downloads and decompilation happen entirely in your browser."
+            },
+            {
+                "url": "https://locatorbar.crab.trade/",
+                "name": "locatorbar color&neighbour checker",
+                "tooltip": "Find other players with the same locator bar color as you."
+            },
+            {
+                "url": "https://laby.net/tools",
+                "name": "Laby's Tools",
+                "tooltip": "Free tools, generators and calculators for Minecraft - right in your browser"
+            },
+            {
+                "url": "https://www.modpackindex.com/",
+                "name": "Modpackindex",
+                "tooltip": "Find or Compare Mods/Modpacks"
+            },
+            {
+                "url": "https://alacraft.day/en",
+                "name": "Alacraft",
+                "tooltip": "Minecraft Tools & Refrence Wiki"
+            }
+        ]
+    },
+    {
+        "tool": "Resourcepacks",
+        "links": [
+            {
+                "url": "https://convertmcpack.net/",
+                "name": "Convertmcpack",
+                "tooltip": "Make any Minecraft texture pack work for every version! Pack not converting?"
+            },
+            {
+                "url": "https://packcrafter.net/",
+                "name": "Packcrafter",
+                "tooltip": ""
+            }
+        ]
+    },
+    {
+        "tool": "Data Generation",
+        "links": [
+            {
+                "url": "https://crafting.thedestruc7i0n.ca/",
+                "name": "Thedestruc7i0n‘s Crafting Recipe Generator",
+                "tooltip": "Crafting recipe generator for Minecraft Java Edition and Bedrock Edition"
+            },
+            {
+                "url": "https://advancements.thedestruc7i0n.ca/",
+                "name": "Thedestruc7i0n‘s advancements Generator",
+                "tooltip": "advancements generator for Minecraft 1.12-1.16!"
+            },
+            {
+                "url": "https://shadoukita.github.io/kubejs-recipe-builder/",
+                "name": "Kubejs Recipe Builder",
+                "tooltip": ""
+            }
+        ]
+    },
+    {
+        "tool": "Guides n’ Mods",
+        "links": [
+            {
+                "url": "https://modbay.org/",
+                "name": "Modbay",
+                "tooltip": ""
+            },
+            {
+                "url": "https://iamcal.github.io/enchant-order/",
+                "name": "Enchant Order",
+                "tooltip": ""
+            },
+            {
+                "url": "https://enchantmentoptimization.vercel.app/",
+                "name": "Enchantment optimizer",
+                "tooltip": "Get the most efficient anvil combinations to minimize XP cost and avoid the dreaded \"Too Expensive!\" message in Minecraft. Now supports both Minecraft Java Edition and Bedrock Edition anvil mechanics!"
+            },
+            {
+                "url": "https://minetrim.com/",
+                "name": "Minetrim",
+                "tooltip": "Create and preview your own Minecraft armor trim combinations"
+            },
+            {
+                "url": "https://www.armortrims.com/",
+                "name": "Armortrims",
+                "tooltip": "Armor Trim Previewer"
+            },
+            {
+                "url": "https://laby.net/",
+                "name": "Laby's Minecraft Hub",
+                "tooltip": "Skins, profiles, servers & more. All in one place."
+            },
+            {
+                "url": "https://moddex.gg/",
+                "name": "Moddex",
+                "tooltip": "Explore Minecraft Mods and Modpacks"
+            }
+        ]
+    },
+    {
+        "tool": "Statistics",
+        "links": [
+            {
+                "url": "https://bstats.org/",
+                "name": "Bstats",
+                "tooltip": "bStats shows you exactly that. See server counts, version adoption, and custom metrics across every major Minecraft and Hytale server platform. Free to use, respects privacy, and integrates in minutes."
+            },
+            {
+                "url": "https://github.com/toolbox4minecraft/amidst",
+                "name": "Amidst",
+                "tooltip": "Advanced Minecraft Interface and Data/Structure Tracking"
+            },
+            {
+                "url": "https://onlinemo.de/world",
+                "name": "Onlinemo",
+                "tooltip": ""
+            }
+        ]
+    },
+    {
+        "tool": "Server Browser",
+        "links": [
+            {
+                "url": "https://findmcserver.com/",
+                "name": "Findmcserver",
+                "tooltip": "Find A Minecraft Server"
+            },
+            {
+                "url": "https://minecraft.buzz/",
+                "name": "Minecraft Buzz",
+                "tooltip": "Find A Minecraft Server."
+            }
+        ]
+    },
+    {
+        "tool": "Server Hosting",
+        "links": [
+            {
+                "url": "https://wisehosting.com/blog/every-minecraft-server-hosting-provider",
+                "name": "Every Minecraft Server Hosting Provider by Wisehosting",
+                "tooltip": ""
+            }
+        ]
+    },
+    {
+        "tool": "Games",
+        "links": [
+            {
+                "url": "https://craftconnections.net/",
+                "name": "Craftconnections",
+                "tooltip": "Create groups of four things in Minecraft that are related!"
+            },
+            {
+                "url": "https://joakimthorsen.github.io/MCPropertyEncyclopedia/propertydle/",
+                "name": "Propertydle",
+                "tooltip": "A Minecraft Block Guessing Game"
+            },
+            {
+                "url": "https://minecraftquiz.com/home",
+                "name": "Minecraftquiz",
+                "tooltip": "Multiple Minecraft Quizes"
+            },
+            {
+                "url": "https://prismarinejs.github.io/prismarine-web-client/",
+                "name": "Prismarine Web Client",
+                "tooltip": "A Web recreation of Minecraft Java Edition"
+            }
+        ]
+    },
+    {
+        "tool": "Map Creation",
+        "links": [
+            {
+                "url": "https://www.worldpainter.net/",
+                "name": "Worldpainter",
+                "tooltip": "WorldPainter is an interactive map generator"
+            },
+            {
+                "url": "https://github.com/theonlytruemuck/mcOpticalGenisis",
+                "name": "McOpticalGenisis",
+                "tooltip": "an app to convert any pixel art into a minecraft structure file"
+            }
+        ]
+    },
+    {
+        "tool": "World Management",
+        "links": [
+            {
+                "url": "https://www.amuletmc.com/",
+                "name": "Amuletmc",
+                "tooltip": "Minecraft world editor and converter that supports every version since Java 1.12 and Bedrock 1.7"
+            },
+            {
+                "url": "https://github.com/Querz/mcaselector",
+                "name": "Mcaselector",
+                "tooltip": "A tool to select chunks from Minecraft worlds for deletion or export."
+            },
+            {
+                "url": "https://www.chunker.app/",
+                "name": "Chunker",
+                "tooltip": "Open Source Minecraft World Converter"
+            },
+            {
+                "url": "https://www.orefinder.gg/",
+                "name": "Orefinder",
+                "tooltip": ""
+            },
+            {
+                "url": "https://cubical.xyz/",
+                "name": "Cubical",
+                "tooltip": "Cubical is the most advanced online editor, creator and viewer for Minecraft compatible projects and builds."
+            },
+            {
+                "url": "https://www.seedmap.app/",
+                "name": "Seedmap",
+                "tooltip": "a fast, browser-based Minecraft seed map and structure/biome locator for Java and Bedrock."
+            },
+            {
+                "url": "https://www.seeds.gg/",
+                "name": "Seeds",
+                "tooltip": "View seeds, find structures and locate ores. Paste a seed and explore the entire world on an interactive map before you generate it."
+            },
+            {
+                "url": "https://www.mcseeder.com/?seed=2218406867&version=1.21.11",
+                "name": "Mcseeder",
+                "tooltip": ""
+            },
+            {
+                "url": "https://mcseedmap.net/",
+                "name": "Mcseedmap",
+                "tooltip": ""
+            },
+            {
+                "url": "https://map.jacobsjo.eu/",
+                "name": "Jacobsjo",
+                "tooltip": ""
+            }
+        ]
+    },
+    {
+        "tool": "Rendering",
+        "links": [
+            {
+                "url": "https://unmined.net/",
+                "name": "Unmined",
+                "tooltip": "Minecraft & Hytale World Viewer"
+            },
+            {
+                "url": "https://github.com/Cubitect/cubiomes-viewer",
+                "name": "Cubiomes Viewer",
+                "tooltip": "An efficient graphical Minecraft seed finder and map viewer."
+            },
+            {
+                "url": "https://github.com/mapcrafter/mapcrafter",
+                "name": "Mapcrafter",
+                "tooltip": "High Performance Minecraft Map Renderer."
+            },
+            {
+                "url": "https://chunky-dev.github.io/docs/",
+                "name": "Chunky",
+                "tooltip": "Render photorealistic scenes of your Minecraft worlds with path tracing. Supports Minecraft 1.2.1 and up."
+            },
+            {
+                "url": "https://overviewer.org/",
+                "name": "Overviewer",
+                "tooltip": "a high-resolution Minecraft world renderer with a LeafletJS interface"
+            },
+            {
+                "url": "https://kahomayo.github.io/monolith-renderer/",
+                "name": "Monolith Renderer",
+                "tooltip": "The map displays how Minecraft versions inf-20100611 to a1.1.2_01 generated terrain."
+            },
+            {
+                "url": "https://minerender.org/",
+                "name": "Minerender",
+                "tooltip": "Quick, Easy, Interactive 3D/2D Renders of Minecraft"
+            }
+        ]
+    },
+    {
+        "tool": "Map Art",
+        "links": [
+            {
+                "url": "https://github.com/tryashtar/image-map",
+                "name": "Image Map",
+                "tooltip": "Converts image to maps for Minecraft Java and Bedrock"
+            },
+            {
+                "url": "https://blocky.tools/maps",
+                "name": "Blocky Map to PNG",
+                "tooltip": "Convert minecraft Maps to PNGs"
+            },
+            {
+                "url": "https://mc-map.djfun.de/",
+                "name": "Djfun Image to Map",
+                "tooltip": "Convert Images into Maps"
+            },
+            {
+                "url": "https://www.minecraftmapmaker.com/",
+                "name": "Minecraftmapmaker",
+                "tooltip": "convert Images into Maps"
+            }
+        ]
+    },
+    {
+        "tool": "Music",
+        "links": [
+            {
+                "url": "https://noteblock.studio/",
+                "name": "Noteblock",
+                "tooltip": "An Open-Source Minecraft Music Editor"
+            }
+        ]
+    },
+    {
+        "tool": "Banner Art",
+        "links": [
+            {
+                "url": "https://github.com/MARSTeamMC/Image2Banners",
+                "name": "Image2Banners",
+                "tooltip": "Converts images into complex Minecraft banners."
+            },
+            {
+                "url": "https://makebead.com/minecraft-banner-letters/",
+                "name": "Minecraft Banner Letters",
+                "tooltip": ""
+            }
+        ]
+    },
+    {
+        "tool": "Mojang",
+        "links": [
+            {
+                "url": "https://minecraft.wiki/w/Skin#Templates",
+                "name": "Minecraft Official Skins",
+                "tooltip": "Official skin templates"
+            },
+            {
+                "url": "https://mcsrc.dev/",
+                "name": "Mcsrc",
+                "tooltip": "mcsrc.dev is a browser-based tool for viewing decompiled Minecraft Java Edition source code"
+            },
+            {
+                "url": "https://mojira-viewer.jacobsjo.eu/",
+                "name": "Jacobsjo's Unofficial Mojira Viewer",
+                "tooltip": ""
+            },
+            {
+                "url": "https://bugs.mojang.com/",
+                "name": "Official Bug Tracker",
+                "tooltip": "Mojang's Official Issue Tracker."
+            }
+        ]
+    },
+    {
+        "tool": "Colors",
+        "links": [
+            {
+                "url": "https://colorswall.com/palette/3847",
+                "name": "Colorswall",
+                "tooltip": "Minecraft 16 colors."
+            },
+            {
+                "url": "https://1280px.github.io/hueblocks/",
+                "name": "Hueblocks",
+                "tooltip": "Create beautiful block gradients in a few clicks!"
+            }
+        ]
+    },
+    {
+        "tool": "Skin Creation",
+        "links": [
+            {
+                "url": "https://mcskins.top/flipskin",
+                "name": "Flipskin",
+                "tooltip": "This tool will help to fix your Minecraft skin if you made it backwards by mistake"
+            },
+            {
+                "url": "https://babutxa.github.io/flipMinecraftSkin/",
+                "name": "FlipMinecraftSkin",
+                "tooltip": "Flip Minecraft skin texture"
+            },
+            {
+                "url": "https://www.puttyland.com/santafy/",
+                "name": "Santafy",
+                "tooltip": "Minecraft Santa Hat Skin Generator."
+            },
+            {
+                "url": "https://xxlsteve.net/tools/cardboardify/",
+                "name": "Cardboardify",
+                "tooltip": "Cardboardify Minecraft skin."
+            },
+            {
+                "url": "https://www.planetminecraft.com/skin-editor/",
+                "name": "PMC Skin Editor",
+                "tooltip": "Planetminecraft's Skin Editor"
+            },
+            {
+                "url": "https://minecraft.novaskin.me/",
+                "name": "Novaskin",
+                "tooltip": "Novaskin Skin Editor"
+            },
+            {
+                "url": "https://www.mineskin.pro/en/editor/",
+                "name": "Mineskin",
+                "tooltip": ""
+            },
+            {
+                "url": "https://needcoolershoes.com/",
+                "name": "Needcoolershoes",
+                "tooltip": ""
+            },
+            {
+                "url": "https://mcposer.pcky.dev/",
+                "name": "Player Poser",
+                "tooltip": ""
+            }
+        ]
+    },
+    {
+        "tool": "Mod/addon/Plugin Creation",
+        "links": [
+            {
+                "url": "https://wiki.quiltmc.org/en",
+                "name": "Quiltmc",
+                "tooltip": "Modloader"
+            },
+            {
+                "url": "https://bedrock.dev/",
+                "name": "Bedrock",
+                "tooltip": "Minecraft Bedrock Edition Documentation"
+            },
+            {
+                "url": "https://docs.papermc.io/",
+                "name": "Papermc",
+                "tooltip": "Plugin Loader"
+            },
+            {
+                "url": "https://linkie.shedaniel.dev/",
+                "name": "Shedaniel's Linkie",
+                "tooltip": ""
+            },
+            {
+                "url": "https://bridge-core.github.io/",
+                "name": "Bridge IDE",
+                "tooltip": "A powerful IDE for Minecraft Add-Ons"
+            },
+            {
+                "url": "https://mcreator.net/",
+                "name": "Mcreator",
+                "tooltip": "MCreator is an open-source software used to make Minecraft Java Edition mods, Bedrock Edition Add-Ons, resource packs, and data packs using an intuitive easy-to-learn interface or with an integrated code editor."
+            },
+            {
+                "url": "https://mctools.dev/",
+                "name": "Minecraft Creator Tools",
+                "tooltip": "Create and Edit your own Minecraft Addons"
+            }
+        ]
+    },
+    {
+        "tool": "Wiki",
+        "links": [
+            {
+                "url": "https://wiki.bedrock.dev/",
+                "name": "Bedrock Wiki",
+                "tooltip": "This wiki is a knowledge-sharing website for technical features of Minecraft Bedrock, containing documentation, tutorials, and general how-to information."
+            },
+            {
+                "url": "https://datapack.wiki/",
+                "name": "Datapack Hub",
+                "tooltip": "Guides, examples, and references for Minecraft Java data packs. Find the information you need, troubleshoot problems, and get back to building."
+            }
+        ]
+    },
+    {
+        "tool": "NBT Viewer",
+        "links": [
+            {
+                "url": "https://www.brandonfowler.me/nbtreader/",
+                "name": "Nbtreader",
+                "tooltip": ""
+            },
+            {
+                "url": "https://structure-viewer.ewanhowell.com",
+                "name": "Ewanhowell's Structure Viewer",
+                "tooltip": ""
+            }
+        ]
+    },
+    {
+        "tool": "IDE Extensions",
+        "links": [
+            {
+                "url": "https://marketplace.visualstudio.com/items?itemName=Misodee.vscode-nbt",
+                "name": "Misode's NBT Viewer",
+                "tooltip": "a VSCode extension"
+            },
+            {
+                "url": "https://marketplace.visualstudio.com/items?itemName=SPGoding.datapack-language-server",
+                "name": "Datapack Helper Plus by Spyglass",
+                "tooltip": "a VSCode Extension"
+            }
+        ]
+    },
+    {
+        "tool": "Ai",
+        "links": [
+            {
+                "url": "https://endcrystal.ai/",
+                "name": "Endcrystal Ai",
+                "tooltip": "Describe a plugin in plain English and EndCrystal writes the Paper code, commands, permissions and config for you."
+            },
+            {
+                "url": "https://foundry.archreon.com/",
+                "name": "Archreon",
+                "tooltip": "AI that reads Minecraft's source code to build your mods."
+            },
+            {
+                "url": "https://blockgpt.ai",
+                "name": "Blockgpt",
+                "tooltip": "Describe a build or upload an image, and get a Minecraft schematic you can paste straight into your world"
+            },
+            {
+                "url": "https://www.modbot.gg/",
+                "name": "Modbot",
+                "tooltip": "Make Minecraft modpacks by describing what you want."
+            }
+        ]
+    },
+    {
+        "tool": "Content Creators",
+        "links": [
+            {
+                "url": "https://www.youtube.com/@Cl0udWolf/",
+                "name": "@Cl0udWolf",
+                "tooltip": "Datapack and Commands Youtuber"
+            },
+            {
+                "url": "https://www.youtube.com/@Legitimoose",
+                "name": "@Legitimoose",
+                "tooltip": "Datapack and Commands Youtuber"
+            },
+            {
+                "url": "https://www.youtube.com/@Quackleb",
+                "name": "@Quackleb",
+                "tooltip": "Datapack and Commands Youtuber"
+            },
+            {
+                "url": "https://www.youtube.com/@conure512",
+                "name": "@Conure512",
+                "tooltip": "Datapack Youtuber"
+            },
+            {
+                "url": "https://goatedgg.com/",
+                "name": "Goatedgg's Website",
+                "tooltip": ""
             }
         ]
     }
