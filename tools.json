@@ -507,6 +507,11 @@
                 "url": "https://www.plotz.co.uk/plotz-model.php?model=Ellipsoid",
                 "name": "Plotz Ellipsoid Generator",
                 "tooltip": ""
+            },
+            {
+                "url": "https://chunkwise.cc/build-designer/circle-calculator",
+                "name": "Chunkwise Circle Calculator",
+                "tooltip": "Plan circles and ellipses with starting coordinates, row lengths and block counts."
             }
         ]
     },
